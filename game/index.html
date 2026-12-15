@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Twin Conservatory — Spot the Difference</title>
+<meta name="description" content="An original spot-the-difference game: five hand-painted twin scenes — a glass conservatory, a night market, an observatory, a ship's galley and a mushroom forest. Find every difference before the clock runs out.">
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0; min-height: 100%;
+    background: radial-gradient(1200px 720px at 50% 26%, #274b3a 0%, #10231b 58%, #07130e 100%);
+    color: #f7eed2;
+    font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  }
+  main {
+    min-height: 100vh; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: 10px; padding: 14px;
+  }
+  canvas#game {
+    width: min(1280px, 98vw);
+    aspect-ratio: 16 / 9;
+    height: auto;
+    border-radius: 16px;
+    box-shadow: 0 26px 72px rgba(0,0,0,0.66), 0 0 0 2px rgba(255,217,122,0.38);
+    background: #10231b;
+    touch-action: none;
+    cursor: crosshair;
+  }
+  footer {
+    max-width: 1280px; text-align: center; font-size: 14px; line-height: 1.55;
+    color: #c4d8c2;
+  }
+  footer strong { color: #ffd97a; }
+  kbd {
+    background: #1d3a2c; border: 1px solid rgba(255,217,122,0.42);
+    border-bottom-width: 3px; border-radius: 5px; padding: 0 6px;
+    font-family: inherit; font-size: 13px; color: #f7eed2;
+  }
+</style>
+</head>
+<body>
+<main>
+  <canvas id="game" width="1280" height="720"
+    aria-label="The Twin Conservatory spot the difference game. Click a difference in either picture, or move the golden lens with arrow keys and press Enter. H for a hint, R to restart, 1 to 5 for levels, Z for Zen mode, M for sound."></canvas>
+  <footer>
+    <strong>The Twin Conservatory</strong> — two pictures, a handful of lies.
+    Click a difference in <em>either</em> panel; a wrong guess costs 5 seconds and a heart.<br>
+    <kbd>←↑→↓</kbd> move lens · <kbd>Enter</kbd> mark · <kbd>H</kbd> hint · <kbd>R</kbd> restart ·
+    <kbd>1</kbd>–<kbd>5</kbd> level · <kbd>Z</kbd> Zen (no clock) · <kbd>M</kbd> sound · <kbd>Esc</kbd> menu
+  </footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
